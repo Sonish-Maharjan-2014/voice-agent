@@ -1,0 +1,8 @@
+mlx-whisper
+mlx-audio
+silero-vad
+sounddevice
+ollama
+fastapi
+uvicorn[standard]
+python-multipart
